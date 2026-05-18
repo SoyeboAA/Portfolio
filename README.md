@@ -22,7 +22,8 @@ I evaluate hospital workflows, billing, and resource utilization to eliminate in
 *A glimpse of some of the projects I've been working on.*
 
 **Patient Admissions and Demographic Distribution across major Medical Conditions. .**
-![image](1 anietie etuk data analytics car project.jpeg)
+* How I helped Management to build a single automated dashboard that updates whenever a new month’s data is received, without manual rework
+![image]()
 
 The sinking of the Titanic is one of the most infamous shipwrecks in history.
 
