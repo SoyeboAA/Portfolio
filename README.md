@@ -24,7 +24,7 @@ I evaluate hospital workflows, billing, and resource utilization to eliminate in
 **Patient Admissions and Demographic Distribution across major Medical Conditions. .**
 *How I used data analytics to help Management clearly understand what has happened during the year in view before making any strategic or operational decisions.*
 
-![image](dashboard patients admission.png)
+![image](dashboard_patients_admission.png)
 
 
 **Automation of Leads Reports Dashboard.**
