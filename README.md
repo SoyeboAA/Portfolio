@@ -53,7 +53,7 @@ I evaluate hospital workflows, billing, and resource utilization to eliminate in
     </tr>
     <tr>
       <td>⬇️</td>
-      <td><a href="https://soyeboaa.github.io/Portfolio/">Download my CV</a></td>
+      <td><a href="abdul-ahmed_soyebo_resume.pdf">Download my CV</a></td>
     </tr>
     <tr>
       <td>🌐</td>
