@@ -22,17 +22,16 @@ I evaluate hospital workflows, billing, and resource utilization to eliminate in
 *A glimpse of some of the projects I've been working on.*
 
 **Patient Admissions and Demographic Distribution across major Medical Conditions. .**
-* How I helped Management to build a single automated dashboard that updates whenever a new month’s data is received, without manual rework
+*How I used data analytics to help Management clearly understand what has happened during the year in view before making any strategic or operational decisions.*
+
+![image](dashboard patients admission.png)
+
+
+**Automation of Leads Reports Dashboard.**
+
+*How I helped Management to build a single automated dashboard that updates whenever a new month’s data is received, without manual rework*
+
 ![image]()
-
-The sinking of the Titanic is one of the most infamous shipwrecks in history.
-
-
-[Read More](https://www.linkedin.com/pulse/predictive-modeling-hypothesis-testing-using-titanic-dataset-anietie/)
-
-**Predictive Modeling and Hypothesis Testing using Titanic Dataset.**
-
-![image](2 anietie etuk data analytics sales project.jpg)
 
 On April 15, 1912, during her maiden voyage, the widely considered “unsinkable” RMS Titanic sank after colliding with an iceberg. 
 
