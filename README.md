@@ -5,23 +5,23 @@
 Hello! I'm Abdul-Ahmed Soyebo 🤓, a health data analyst with a passion for turning health data into actionable insights. 
 
 <!--Mention your top/relevant skills here - core and soft skills-->
-## WHAT I DO
+## SKILLS
 
 *As a Health Analyst, I transform complex clinical, financial, and operational healthcare data into actionable insights that optimize patient outcomes, improve hospital efficiency, and drive data-driven decision-making.*
 
 **- ✅ Data-Driven Patient Care.**
 I analyze complex clinical data and patient outcomes to help healthcare providers shift from reactive treatment to proactive, preventive care.
 
-**- ✅ Operational & Financial Optimization. **
+**- ✅ Operational & Financial Optimization.**
 I evaluate hospital workflows, billing, and resource utilization to eliminate inefficiencies, reduce costs, and streamline medical operations. 
 
 
 <!--Section 2: List 3-4 key projects-->
-## MY PORTFOLIO 
+## PROJECTS 
 
 *A glimpse of some of the projects I've been working on.*
 
-**Predictive Modeling and Hypothesis Testing using Titanic Dataset.**
+**Patient Admissions and Demographic Distribution across major Medical Conditions. .**
 ![image](1 anietie etuk data analytics car project.jpeg)
 
 The sinking of the Titanic is one of the most infamous shipwrecks in history.
